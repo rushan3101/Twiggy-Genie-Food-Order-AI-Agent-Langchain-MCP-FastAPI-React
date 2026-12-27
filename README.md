@@ -2,6 +2,17 @@
 
 Twiggy Genie is a full-stack, multi-service AI food ordering platform where users discover restaurants, browse menus, manage carts, confirm orders with Human-in-the-Loop (HITL) approval, and track deliveries in real time — using natural language (English and Hinglish) through both the **Twiggy Genie** web app and external MCP-compatible AI assistants.
 
+## Live Deployments (Render)
+
+| Service | Public URL | Key Endpoints |
+|---|---|---|
+| **React Frontend** | https://twiggy-genie-frontend-vp3z.onrender.com | Web App UI |
+| **Genie Agent API** | https://twiggy-genie-agent-api.onrender.com | `/health`, `/docs`, `/api/chat`, `/api/orders/{id}/stream` |
+| **MCP Server** | https://twiggy-genie-mcp-server-c51y.onrender.com | `/health`, `/mcp`, `POST /api/eval/token` |
+| **Commerce API** | https://twiggy-genie-commerce-api-9vem.onrender.com | `/health`, `/docs`, `/api/restaurants`, `/api/orders` |
+
+> **Note:** Free-tier Render web services may spin down after inactivity; the first request after idle can take ~30–50 seconds.
+
 ---
 
 ## Table of Contents
